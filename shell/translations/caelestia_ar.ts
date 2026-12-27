@@ -27743,4 +27743,55 @@ The bar disappears while it runs: Plasma&apos;s own desktop and panel come back 
       <translation>غير معروف</translation>
     </message>
   </context>
+  <context>
+    <name>Hijri</name>
+    <message>
+      <source>Muharram</source>
+      <translation>محرم</translation>
+    </message>
+    <message>
+      <source>Safar</source>
+      <translation>صفر</translation>
+    </message>
+    <message>
+      <source>Rabi al-Awwal</source>
+      <translation>ربيع الأول</translation>
+    </message>
+    <message>
+      <source>Rabi al-Thani</source>
+      <translation>ربيع الآخر</translation>
+    </message>
+    <message>
+      <source>Jumada al-Ula</source>
+      <translation>جمادى الأولى</translation>
+    </message>
+    <message>
+      <source>Jumada al-Akhirah</source>
+      <translation>جمادى الآخرة</translation>
+    </message>
+    <message>
+      <source>Rajab</source>
+      <translation>رجب</translation>
+    </message>
+    <message>
+      <source>Shaban</source>
+      <translation>شعبان</translation>
+    </message>
+    <message>
+      <source>Ramadan</source>
+      <translation>رمضان</translation>
+    </message>
+    <message>
+      <source>Shawwal</source>
+      <translation>شوال</translation>
+    </message>
+    <message>
+      <source>Dhu al-Qidah</source>
+      <translation>ذو القعدة</translation>
+    </message>
+    <message>
+      <source>Dhu al-Hijjah</source>
+      <translation>ذو الحجة</translation>
+    </message>
+  </context>
 </TS>

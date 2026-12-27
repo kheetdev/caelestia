@@ -361,6 +361,14 @@ Item {
                     color: Colours.palette.m3onSurfaceVariant
                     font.pointSize: Tokens.font.body.medium.pointSize * root.fontScale
                 }
+
+                StyledText {
+                    objectName: "clockHijriDate"
+                    visible: text !== ""
+                    text: Time.hijriText
+                    color: Colours.palette.m3onSurfaceVariant
+                    font.pointSize: Tokens.font.body.small.pointSize * root.fontScale
+                }
             }
 
             // It's a toggle, so it changes shape with its state: fully round on the week,

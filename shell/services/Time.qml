@@ -23,6 +23,9 @@ Singleton {
     //: Qt date pattern with the short month name and the day, e.g. "Dec 8".
     readonly property string dayMonthFormat: qsTr("MMM d")
 
+    //: The Hijri date for the same day, e.g. "17 Rajab 1448".
+    readonly property string hijriText: Hijri.text(date)
+
     readonly property list<string> timeComponents: format(Units.twelveHourClock ? "hh:mm:A" : "hh:mm").split(":")
     readonly property string hourStr: timeComponents[0] ?? ""
     readonly property string minuteStr: timeComponents[1] ?? ""
