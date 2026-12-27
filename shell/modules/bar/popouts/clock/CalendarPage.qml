@@ -36,6 +36,36 @@ ColumnLayout {
 
     readonly property int year: shown.getFullYear()
 
+    readonly property var prayerTimes: PrayerTimes.timesOn(new Date())
+
+    readonly property string prayerLine: {
+        const t = root.prayerTimes;
+        if (!t)
+            return "";
+        return [["fajr", qsTr("Fajr")], ["sunrise", qsTr("Sunrise")], ["dhuhr", qsTr("Dhuhr")],
+                ["asr", qsTr("Asr")], ["maghrib", qsTr("Maghrib")], ["isha", qsTr("Isha")]]
+            .filter(([key]) => t[key])
+            .map(([key, name]) => `${name} ${t[key]}`)
+            .join(" · ");
+    }
+
+    readonly property string prayerNext: {
+        const next = PrayerTimes.next(new Date());
+        return next ? qsTr("Next: %1").arg(`${root.prayerName(next.key)} ${next.time}`) : "";
+    }
+
+    function prayerName(key: string): string {
+        switch (key) {
+        case "fajr": return qsTr("Fajr");
+        case "sunrise": return qsTr("Sunrise");
+        case "dhuhr": return qsTr("Dhuhr");
+        case "asr": return qsTr("Asr");
+        case "maghrib": return qsTr("Maghrib");
+        case "isha": return qsTr("Isha");
+        default: return "";
+        }
+    }
+
     readonly property string todayKey: Time.format("yyyy-MM-dd")
 
     readonly property bool onCurrentMonth: todayKey.startsWith(Qt.formatDate(shown, "yyyy-MM"))
@@ -821,6 +851,27 @@ ColumnLayout {
             model: root.upcomingRows
 
             UpcomingRow {}
+        }
+
+        // The day's prayer times. Hidden until a place is set in the shell's settings, and
+        // drawn as one line so a narrow popout cannot stack them into the calendar above.
+        StyledText {
+            objectName: "prayerTimesLine"
+            Layout.alignment: Qt.AlignLeft
+            Layout.topMargin: Tokens.padding.small
+            visible: root.prayerLine !== ""
+            text: root.prayerLine
+            color: Colours.palette.m3onSurfaceVariant
+            font.pointSize: Tokens.font.label.medium.pointSize * root.fontScale
+        }
+
+        StyledText {
+            objectName: "prayerNextLine"
+            Layout.alignment: Qt.AlignLeft
+            visible: root.prayerNext !== ""
+            text: root.prayerNext
+            color: Colours.palette.m3primary
+            font.pointSize: Tokens.font.label.medium.pointSize * root.fontScale
         }
 
         StyledText {

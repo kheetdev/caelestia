@@ -33,6 +33,12 @@ CONFIG_LIST_TYPE(CalendarSource, CalendarSourceList)
 class ServiceConfig : public settings::ObjectNode {
     CONFIG_NODE(ServiceConfig, settings::ObjectNode)
 
+    // Prayer times: a place to compute for, and which convention to use. The angles live in
+    // shell/scripts/prayer_times.py; the default is Cairo's Egyptian General Authority.
+    CONFIG_GLOBAL_PROPERTY(QString, prayerCity, QString())
+    CONFIG_GLOBAL_PROPERTY(double, prayerLatitude, 0.0)
+    CONFIG_GLOBAL_PROPERTY(double, prayerLongitude, 0.0)
+    CONFIG_GLOBAL_PROPERTY(QString, prayerMethod, QStringLiteral("egypt"))
     CONFIG_GLOBAL_PROPERTY(QString, weatherLocation, QString())
     CONFIG_GLOBAL_ENUM_PROPERTY(TemperatureUnit, weatherUnits, TemperatureUnit::Auto)
     CONFIG_GLOBAL_ENUM_PROPERTY(TemperatureUnit, sensorUnits, TemperatureUnit::Celsius)

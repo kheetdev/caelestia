@@ -4705,7 +4705,35 @@
       <source>Refresh</source>
       <translation>تحديث</translation>
     </message>
-  </context>
+      <message>
+      <source>Fajr</source>
+      <translation>الفجر</translation>
+    </message>
+    <message>
+      <source>Sunrise</source>
+      <translation>الشروق</translation>
+    </message>
+    <message>
+      <source>Dhuhr</source>
+      <translation>الظهر</translation>
+    </message>
+    <message>
+      <source>Asr</source>
+      <translation>العصر</translation>
+    </message>
+    <message>
+      <source>Maghrib</source>
+      <translation>المغرب</translation>
+    </message>
+    <message>
+      <source>Isha</source>
+      <translation>العشاء</translation>
+    </message>
+    <message>
+      <source>Next: %1</source>
+      <translation>التالي: %1</translation>
+    </message>
+</context>
   <context>
     <name>CalendarWidget</name>
     <message>
