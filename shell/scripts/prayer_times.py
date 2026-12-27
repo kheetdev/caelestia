@@ -24,7 +24,7 @@ import argparse
 import json
 import math
 import sys
-from datetime import date, datetime, timedelta, timezone
+from datetime import date, datetime, timedelta
 
 METHODS = {
     # name: (fajr angle, isha angle or None, isha minutes after maghrib, asr shadow factor)
@@ -54,10 +54,10 @@ def sun_position(jd):
     d = jd - 2451545.0
     g = (357.529 + 0.98560028 * d) % 360.0
     q = (280.459 + 0.98564736 * d) % 360.0
-    l = (q + 1.915 * math.sin(g * DEG) + 0.020 * math.sin(2 * g * DEG)) % 360.0
+    lam = (q + 1.915 * math.sin(g * DEG) + 0.020 * math.sin(2 * g * DEG)) % 360.0
     e = 23.439 - 0.00000036 * d
-    decl = math.degrees(math.asin(math.sin(e * DEG) * math.sin(l * DEG)))
-    ra = math.degrees(math.atan2(math.cos(e * DEG) * math.sin(l * DEG), math.cos(l * DEG))) / 15.0
+    decl = math.degrees(math.asin(math.sin(e * DEG) * math.sin(lam * DEG)))
+    ra = math.degrees(math.atan2(math.cos(e * DEG) * math.sin(lam * DEG), math.cos(lam * DEG))) / 15.0
     ra = ra % 24
     eqt = (q / 15.0 - ra)
     if eqt > 12:

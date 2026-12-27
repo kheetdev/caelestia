@@ -2705,6 +2705,79 @@ QtObject {
             subPage: "performance"
         },
         {
+            label: qsTr("City"),
+            section: qsTr("Prayer times"),
+            pageIdx: 4,
+            subPage: "prayer"
+        },
+        {
+            label: qsTr("Latitude"),
+            section: qsTr("Prayer times"),
+            pageIdx: 4,
+            subPage: "prayer"
+        },
+        {
+            label: qsTr("Longitude"),
+            section: qsTr("Prayer times"),
+            pageIdx: 4,
+            subPage: "prayer"
+        },
+        {
+            label: qsTr("Calculation method"),
+            description: qsTr("Which angles the times are computed from"),
+            section: qsTr("Prayer times"),
+            pageIdx: 4,
+            subPage: "prayer"
+        },
+        {
+            label: qsTr("Play the adhan at prayer time"),
+            section: qsTr("Prayer times"),
+            pageIdx: 4,
+            subPage: "prayer"
+        },
+        {
+            label: qsTr("Volume"),
+            section: qsTr("Prayer times"),
+            pageIdx: 4,
+            subPage: "prayer"
+        },
+        {
+            label: qsTr("Remind me on an interval"),
+            section: qsTr("Prayer times"),
+            pageIdx: 4,
+            subPage: "prayer"
+        },
+        {
+            label: qsTr("How often"),
+            section: qsTr("Prayer times"),
+            pageIdx: 4,
+            subPage: "prayer"
+        },
+        {
+            label: qsTr("What it says"),
+            section: qsTr("Prayer times"),
+            pageIdx: 4,
+            subPage: "prayer"
+        },
+        {
+            label: qsTr("Your text"),
+            section: qsTr("Prayer times"),
+            pageIdx: 4,
+            subPage: "prayer"
+        },
+        {
+            label: qsTr("Quiet from"),
+            section: qsTr("Prayer times"),
+            pageIdx: 4,
+            subPage: "prayer"
+        },
+        {
+            label: qsTr("Quiet until"),
+            section: qsTr("Prayer times"),
+            pageIdx: 4,
+            subPage: "prayer"
+        },
+        {
             label: qsTr("Quick Share"),
             section: qsTr("Quick Share"),
             pageIdx: 3,

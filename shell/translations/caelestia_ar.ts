@@ -28089,7 +28089,7 @@ The bar disappears while it runs: Plasma&apos;s own desktop and panel come back 
       <translation>الهدوء حتى</translation>
     </message>
     <message>
-      <source>%1 o'clock</source>
+      <source>%1 o&apos;clock</source>
       <translation>الساعة %1</translation>
     </message>
     <message>
