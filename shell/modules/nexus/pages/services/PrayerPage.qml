@@ -58,6 +58,24 @@ PageBase {
         MenuItem { text: qsTr("Dubai"); value: "dubai" }
     ]
 
+    readonly property list<MenuItem> intervalItems: [
+        MenuItem { text: qsTr("Every 15 minutes"); value: 15 },
+        MenuItem { text: qsTr("Every 30 minutes"); value: 30 },
+        MenuItem { text: qsTr("Every hour"); value: 60 },
+        MenuItem { text: qsTr("Every 2 hours"); value: 120 },
+        MenuItem { text: qsTr("Every 3 hours"); value: 180 }
+    ]
+
+    readonly property list<MenuItem> kindItems: [
+        MenuItem { text: qsTr("Peace and blessings be upon the Prophet"); value: "salawat" },
+        MenuItem { text: qsTr("A dhikr"); value: "dhikr" },
+        MenuItem { text: qsTr("My own text"); value: "custom" }
+    ]
+
+    function intervalLabel(minutes: int): string {
+        return minutes % 60 === 0 ? qsTr("Every %1 hours").arg(minutes / 60) : qsTr("Every %1 minutes").arg(minutes);
+    }
+
     readonly property string query: searchField.field.text.trim().toLowerCase()
     readonly property var matches: root.query === "" ? [] : root.places.filter(p => p.name.toLowerCase().includes(root.query)).slice(0, 6)
 
@@ -207,6 +225,94 @@ PageBase {
                     color: PrayerTimes.error !== "" ? Colours.palette.m3error : Colours.palette.m3onSurfaceVariant
                     font: NexusStyle.secondaryFont
                     wrapMode: Text.Wrap
+                }
+            }
+        }
+
+        SettingsSection {
+            title: qsTr("Reminders")
+
+            ToggleRow {
+                id: reminderToggle
+
+                Layout.fillWidth: true
+                text: qsTr("Remind me on an interval")
+                checked: GlobalConfig.services.prayerReminderEnabled
+                onToggled: {
+                    GlobalConfig.services.prayerReminderEnabled = reminderToggle.checked;
+                    GlobalConfig.save();
+                }
+            }
+
+            SelectRow {
+                Layout.fillWidth: true
+                label: qsTr("How often")
+                fallbackText: root.intervalLabel(GlobalConfig.services.prayerReminderMinutes)
+                menuItems: root.intervalItems
+                active: root.intervalItems.find(item => item.value === GlobalConfig.services.prayerReminderMinutes) ?? null
+
+                onSelected: item => {
+                    GlobalConfig.services.prayerReminderMinutes = item.value;
+                    GlobalConfig.save();
+                }
+            }
+
+            SelectRow {
+                Layout.fillWidth: true
+                label: qsTr("What it says")
+                fallbackText: root.kindItems.find(item => item.value === GlobalConfig.services.prayerReminderKind)?.text ?? qsTr("Peace and blessings be upon the Prophet")
+                menuItems: root.kindItems
+                active: root.kindItems.find(item => item.value === GlobalConfig.services.prayerReminderKind) ?? null
+
+                onSelected: item => {
+                    GlobalConfig.services.prayerReminderKind = item.value;
+                    GlobalConfig.save();
+                }
+            }
+
+            TextFieldRow {
+                id: customField
+
+                Layout.fillWidth: true
+                visible: GlobalConfig.services.prayerReminderKind === "custom"
+                label: qsTr("Your text")
+                placeholderText: GlobalConfig.services.prayerReminderText !== "" ? GlobalConfig.services.prayerReminderText : qsTr("Type what you want to be reminded of")
+
+                onEditingFinished: {
+                    GlobalConfig.services.prayerReminderText = customField.field.text;
+                    GlobalConfig.save();
+                }
+            }
+
+            TextFieldRow {
+                id: quietStartField
+
+                Layout.fillWidth: true
+                label: qsTr("Quiet from")
+                placeholderText: qsTr("%1 o'clock").arg(GlobalConfig.services.prayerQuietStart)
+
+                onEditingFinished: {
+                    const hour = Number(quietStartField.field.text);
+                    if (hour >= 0 && hour <= 23) {
+                        GlobalConfig.services.prayerQuietStart = hour;
+                        GlobalConfig.save();
+                    }
+                }
+            }
+
+            TextFieldRow {
+                id: quietEndField
+
+                Layout.fillWidth: true
+                label: qsTr("Quiet until")
+                placeholderText: qsTr("%1 o'clock").arg(GlobalConfig.services.prayerQuietEnd)
+
+                onEditingFinished: {
+                    const hour = Number(quietEndField.field.text);
+                    if (hour >= 0 && hour <= 23) {
+                        GlobalConfig.services.prayerQuietEnd = hour;
+                        GlobalConfig.save();
+                    }
                 }
             }
         }

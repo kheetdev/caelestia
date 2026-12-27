@@ -28056,5 +28056,116 @@ The bar disappears while it runs: Plasma&apos;s own desktop and panel come back 
       <source>Toronto</source>
       <translation>تورونتو</translation>
     </message>
+    <message>
+      <source>Reminders</source>
+      <translation>التذكيرات</translation>
+    </message>
+    <message>
+      <source>Remind me on an interval</source>
+      <translation>ذكّرني كل فترة</translation>
+    </message>
+    <message>
+      <source>How often</source>
+      <translation>كم مرة</translation>
+    </message>
+    <message>
+      <source>What it says</source>
+      <translation>ماذا يقول</translation>
+    </message>
+    <message>
+      <source>Your text</source>
+      <translation>نصّك</translation>
+    </message>
+    <message>
+      <source>Type what you want to be reminded of</source>
+      <translation>اكتب ما تريد أن تُذكَّر به</translation>
+    </message>
+    <message>
+      <source>Quiet from</source>
+      <translation>الهدوء من</translation>
+    </message>
+    <message>
+      <source>Quiet until</source>
+      <translation>الهدوء حتى</translation>
+    </message>
+    <message>
+      <source>%1 o'clock</source>
+      <translation>الساعة %1</translation>
+    </message>
+    <message>
+      <source>Every 15 minutes</source>
+      <translation>كل ١٥ دقيقة</translation>
+    </message>
+    <message>
+      <source>Every 30 minutes</source>
+      <translation>كل ٣٠ دقيقة</translation>
+    </message>
+    <message>
+      <source>Every hour</source>
+      <translation>كل ساعة</translation>
+    </message>
+    <message>
+      <source>Every 2 hours</source>
+      <translation>كل ساعتين</translation>
+    </message>
+    <message>
+      <source>Every 3 hours</source>
+      <translation>كل ٣ ساعات</translation>
+    </message>
+    <message>
+      <source>Every %1 hours</source>
+      <translation>كل %1 ساعات</translation>
+    </message>
+    <message>
+      <source>Every %1 minutes</source>
+      <translation>كل %1 دقيقة</translation>
+    </message>
+    <message>
+      <source>A dhikr</source>
+      <translation>ذكر</translation>
+    </message>
+    <message>
+      <source>My own text</source>
+      <translation>نصّي</translation>
+    </message>
+    <message>
+      <source>Peace and blessings be upon the Prophet</source>
+      <translation>اللهم صل وسلم على نبينا محمد</translation>
+    </message>
+</context>
+  <context>
+    <name>Reminders</name>
+      <message>
+      <source>Reminder</source>
+      <translation>تذكير</translation>
+    </message>
+    <message>
+      <source>Subhan Allah</source>
+      <translation>سبحان الله</translation>
+    </message>
+    <message>
+      <source>Alhamdulillah</source>
+      <translation>الحمد لله</translation>
+    </message>
+    <message>
+      <source>Allahu Akbar</source>
+      <translation>الله أكبر</translation>
+    </message>
+    <message>
+      <source>La ilaha illa Allah</source>
+      <translation>لا إله إلا الله</translation>
+    </message>
+    <message>
+      <source>Astaghfirullah</source>
+      <translation>أستغفر الله</translation>
+    </message>
+    <message>
+      <source>La hawla wa la quwwata illa billah</source>
+      <translation>لا حول ولا قوة إلا بالله</translation>
+    </message>
+    <message>
+      <source>Peace and blessings be upon the Prophet</source>
+      <translation>اللهم صل وسلم على نبينا محمد</translation>
+    </message>
 </context>
 </TS>

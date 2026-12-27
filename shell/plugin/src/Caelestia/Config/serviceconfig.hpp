@@ -39,6 +39,14 @@ class ServiceConfig : public settings::ObjectNode {
     CONFIG_GLOBAL_PROPERTY(double, prayerLatitude, 0.0)
     CONFIG_GLOBAL_PROPERTY(double, prayerLongitude, 0.0)
     CONFIG_GLOBAL_PROPERTY(QString, prayerMethod, QStringLiteral("egypt"))
+    // Reminders on an interval: off by default, quiet hours in whole hours, and the text is
+    // either praise on the Prophet, a dhikr, or what the person typed.
+    CONFIG_GLOBAL_PROPERTY(bool, prayerReminderEnabled, false)
+    CONFIG_GLOBAL_PROPERTY(int, prayerReminderMinutes, 60)
+    CONFIG_GLOBAL_PROPERTY(QString, prayerReminderKind, QStringLiteral("salawat"))
+    CONFIG_GLOBAL_PROPERTY(QString, prayerReminderText, QString())
+    CONFIG_GLOBAL_PROPERTY(int, prayerQuietStart, 23)
+    CONFIG_GLOBAL_PROPERTY(int, prayerQuietEnd, 6)
     CONFIG_GLOBAL_PROPERTY(QString, weatherLocation, QString())
     CONFIG_GLOBAL_ENUM_PROPERTY(TemperatureUnit, weatherUnits, TemperatureUnit::Auto)
     CONFIG_GLOBAL_ENUM_PROPERTY(TemperatureUnit, sensorUnits, TemperatureUnit::Celsius)
