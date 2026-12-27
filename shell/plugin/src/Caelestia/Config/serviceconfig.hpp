@@ -47,6 +47,10 @@ class ServiceConfig : public settings::ObjectNode {
     CONFIG_GLOBAL_PROPERTY(QString, prayerReminderText, QString())
     CONFIG_GLOBAL_PROPERTY(int, prayerQuietStart, 23)
     CONFIG_GLOBAL_PROPERTY(int, prayerQuietEnd, 6)
+    // The bundled adhan: off until it is asked for, and a volume of its own so it does not have
+    // to follow the notification sounds.
+    CONFIG_GLOBAL_PROPERTY(bool, prayerAdhanEnabled, false)
+    CONFIG_GLOBAL_PROPERTY(double, prayerAdhanVolume, 0.7)
     CONFIG_GLOBAL_PROPERTY(QString, weatherLocation, QString())
     CONFIG_GLOBAL_ENUM_PROPERTY(TemperatureUnit, weatherUnits, TemperatureUnit::Auto)
     CONFIG_GLOBAL_ENUM_PROPERTY(TemperatureUnit, sensorUnits, TemperatureUnit::Celsius)

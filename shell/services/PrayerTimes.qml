@@ -3,6 +3,7 @@ pragma Singleton
 import QtQuick
 import Quickshell
 import Quickshell.Io
+import Caelestia
 import Caelestia.Config
 import qs.services
 
@@ -58,6 +59,43 @@ Singleton {
         return parts.length === 2 ? Number(parts[0]) * 60 + Number(parts[1]) : null;
     }
 
+    function prayerLabel(key: string): string {
+        switch (key) {
+        case "fajr": return qsTr("Fajr");
+        case "sunrise": return qsTr("Sunrise");
+        case "dhuhr": return qsTr("Dhuhr");
+        case "asr": return qsTr("Asr");
+        case "maghrib": return qsTr("Maghrib");
+        case "isha": return qsTr("Isha");
+        default: return "";
+        }
+    }
+
+    // One announcement per prayer per day: the timer ticks every minute, and the key it has
+    // already announced is remembered so a slow minute cannot fire twice.
+    property string _announced: ""
+
+    function checkDue(): void {
+        const now = new Date();
+        const times = root.timesOn(now);
+        if (!times)
+            return;
+        const minutes = now.getHours() * 60 + now.getMinutes();
+        for (const key of ["fajr", "dhuhr", "asr", "maghrib", "isha"]) {
+            const at = root.minutesOf(times[key]);
+            if (at === null || at !== minutes)
+                continue;
+            const id = Qt.formatDate(now, "yyyy-MM-dd") + key;
+            if (root._announced === id)
+                return;
+            root._announced = id;
+            Toaster.toast(qsTr("Prayer time"), root.prayerLabel(key) + " " + times[key], "mosque");
+            if (GlobalConfig.services.prayerAdhanEnabled)
+                Audio.playSoundSource(Quickshell.shellPath("assets/audio/adhan.ogg"), true, GlobalConfig.services.prayerAdhanVolume);
+            return;
+        }
+    }
+
     function refresh(): void {
         if (!root.configured)
             return;
@@ -103,6 +141,13 @@ Singleton {
             if (code !== 0 && root.error === "")
                 root.error = `prayer_times.py exited with ${code}`;
         }
+    }
+
+    Timer {
+        interval: 60 * 1000
+        running: root.configured
+        repeat: true
+        onTriggered: root.checkDue()
     }
 
     Timer {

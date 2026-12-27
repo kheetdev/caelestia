@@ -230,6 +230,39 @@ PageBase {
         }
 
         SettingsSection {
+            title: qsTr("Adhan")
+
+            ToggleRow {
+                id: adhanToggle
+
+                Layout.fillWidth: true
+                text: qsTr("Play the adhan at prayer time")
+                checked: GlobalConfig.services.prayerAdhanEnabled
+                onToggled: {
+                    GlobalConfig.services.prayerAdhanEnabled = adhanToggle.checked;
+                    GlobalConfig.save();
+                }
+            }
+
+            TextFieldRow {
+                id: adhanVolumeField
+
+                Layout.fillWidth: true
+                visible: adhanToggle.checked
+                label: qsTr("Volume")
+                placeholderText: qsTr("%1%").arg(Math.round(GlobalConfig.services.prayerAdhanVolume * 100))
+
+                onEditingFinished: {
+                    const value = Number(adhanVolumeField.field.text);
+                    if (value >= 0 && value <= 100) {
+                        GlobalConfig.services.prayerAdhanVolume = value / 100;
+                        GlobalConfig.save();
+                    }
+                }
+            }
+        }
+
+        SettingsSection {
             title: qsTr("Reminders")
 
             ToggleRow {

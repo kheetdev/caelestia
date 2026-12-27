@@ -1,0 +1,16 @@
+adhan.ogg
+=========
+
+Beautiful adhan.ogg, by Adam-synagda, from Wikimedia Commons.
+Source: https://commons.wikimedia.org/wiki/File:Beautiful_adhan.ogg
+Downloaded: https://upload.wikimedia.org/wikipedia/commons/b/b0/Beautiful_adhan.ogg
+
+Licence: CC0 1.0 Universal (Public Domain Dedication).
+https://creativecommons.org/publicdomain/zero/1.0/
+
+The author dedicated the work to the public domain, so attribution is not required; it is
+given here anyway, because a bundled recording should say where it came from. This file is
+the original Ogg Vorbis upload, unmodified: 154 seconds, stereo, 44.1 kHz, 1,229,032 bytes.
+The licence was read from Commons' own file metadata (LicenseShortName CC0,
+AttributionRequired false, Artist Adam-synagda, Credit "Own work"), not from a description
+of the file.

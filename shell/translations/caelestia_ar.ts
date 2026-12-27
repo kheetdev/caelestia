@@ -28132,6 +28132,22 @@ The bar disappears while it runs: Plasma&apos;s own desktop and panel come back 
       <source>Peace and blessings be upon the Prophet</source>
       <translation>اللهم صل وسلم على نبينا محمد</translation>
     </message>
+    <message>
+      <source>Adhan</source>
+      <translation>الأذان</translation>
+    </message>
+    <message>
+      <source>Play the adhan at prayer time</source>
+      <translation>شغّل الأذان عند وقت الصلاة</translation>
+    </message>
+    <message>
+      <source>Volume</source>
+      <translation>مستوى الصوت</translation>
+    </message>
+    <message>
+      <source>%1%</source>
+      <translation>%1٪</translation>
+    </message>
 </context>
   <context>
     <name>Reminders</name>
@@ -28166,6 +28182,13 @@ The bar disappears while it runs: Plasma&apos;s own desktop and panel come back 
     <message>
       <source>Peace and blessings be upon the Prophet</source>
       <translation>اللهم صل وسلم على نبينا محمد</translation>
+    </message>
+</context>
+  <context>
+    <name>PrayerTimes</name>
+      <message>
+      <source>Prayer time</source>
+      <translation>وقت الصلاة</translation>
     </message>
 </context>
 </TS>
