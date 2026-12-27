@@ -54,18 +54,6 @@ ColumnLayout {
         return next ? qsTr("Next: %1").arg(`${root.prayerName(next.key)} ${next.time}`) : "";
     }
 
-    function prayerName(key: string): string {
-        switch (key) {
-        case "fajr": return qsTr("Fajr");
-        case "sunrise": return qsTr("Sunrise");
-        case "dhuhr": return qsTr("Dhuhr");
-        case "asr": return qsTr("Asr");
-        case "maghrib": return qsTr("Maghrib");
-        case "isha": return qsTr("Isha");
-        default: return "";
-        }
-    }
-
     readonly property string todayKey: Time.format("yyyy-MM-dd")
 
     readonly property bool onCurrentMonth: todayKey.startsWith(Qt.formatDate(shown, "yyyy-MM"))
@@ -162,6 +150,17 @@ ColumnLayout {
 
     property int hovered: -1
 
+    function prayerName(key: string): string {
+        switch (key) {
+        case "fajr": return qsTr("Fajr");
+        case "sunrise": return qsTr("Sunrise");
+        case "dhuhr": return qsTr("Dhuhr");
+        case "asr": return qsTr("Asr");
+        case "maghrib": return qsTr("Maghrib");
+        case "isha": return qsTr("Isha");
+        default: return "";
+        }
+    }
 
     function sameDay(a: date, b: date): bool {
         return a.getFullYear() === b.getFullYear() && a.getMonth() === b.getMonth() && a.getDate() === b.getDate();

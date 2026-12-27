@@ -72,10 +72,6 @@ PageBase {
         MenuItem { text: qsTr("My own text"); value: "custom" }
     ]
 
-    function intervalLabel(minutes: int): string {
-        return minutes % 60 === 0 ? qsTr("Every %1 hours").arg(minutes / 60) : qsTr("Every %1 minutes").arg(minutes);
-    }
-
     readonly property string query: searchField.field.text.trim().toLowerCase()
     readonly property var matches: root.query === "" ? [] : root.places.filter(p => p.name.toLowerCase().includes(root.query)).slice(0, 6)
 
@@ -88,6 +84,10 @@ PageBase {
             .filter(([key]) => t[key])
             .map(([key, name]) => `${name} ${t[key]}`)
             .join(" · ");
+    }
+
+    function intervalLabel(minutes: int): string {
+        return minutes % 60 === 0 ? qsTr("Every %1 hours").arg(minutes / 60) : qsTr("Every %1 minutes").arg(minutes);
     }
 
     function pick(place: var): void {

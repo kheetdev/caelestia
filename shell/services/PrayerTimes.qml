@@ -31,6 +31,10 @@ Singleton {
 
     readonly property var order: ["fajr", "sunrise", "dhuhr", "asr", "maghrib", "isha"]
 
+    // One announcement per prayer per day: the timer ticks every minute, and the key it has
+    // already announced is remembered so a slow minute cannot fire twice.
+    property string _announced: ""
+
     function timesOn(date: date): var {
         return root.byDate[Qt.formatDate(date, "yyyy-MM-dd")] ?? null;
     }
@@ -70,10 +74,6 @@ Singleton {
         default: return "";
         }
     }
-
-    // One announcement per prayer per day: the timer ticks every minute, and the key it has
-    // already announced is remembered so a slow minute cannot fire twice.
-    property string _announced: ""
 
     function checkDue(): void {
         const now = new Date();
