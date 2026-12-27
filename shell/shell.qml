@@ -47,6 +47,13 @@ import "modules/recovery" as Recovery
 ShellRoot {
     id: root
 
+    // Arabic reads right to left. Mirroring from the root flips every surface the shell draws,
+    // including the bar, dock, popouts and Nexus, without each one deciding for itself.
+    // activeLanguage is the catalogue that actually loaded, so a request for Arabic with no
+    // catalogue installed keeps the shell left to right instead of mirroring English text.
+    LayoutMirroring.enabled: Translations.activeLanguage === "ar"
+    LayoutMirroring.childrenInherit: true
+
     property var regionSelector: RegionSelector {}
 
     property var _arpcInit: null

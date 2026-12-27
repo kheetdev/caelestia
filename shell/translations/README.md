@@ -27,3 +27,10 @@ Crowdin notes:
   approved instead of being skipped.
 - Wait more than 30 minutes between manual download runs; otherwise Crowdin
   returns the previous cached build if no source file has changed.
+
+## Arabic in this fork
+
+`caelestia_ar.ts` is maintained by hand here rather than through Crowdin: the
+fork's Arabic work fills the catalogue directly and recompiles it with
+`lrelease`. Do not let a Crowdin pull request overwrite this file; merge its
+other languages, and take Arabic changes from the fork's own commits.
