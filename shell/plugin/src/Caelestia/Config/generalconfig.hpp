@@ -77,7 +77,10 @@ class GeneralConfig : public settings::ObjectNode {
     CONFIG_PROPERTY(bool, minimizeOnMonitorDisconnect, false)
     CONFIG_PROPERTY(qreal, mediaGifSpeedAdjustment, 300)
     CONFIG_PROPERTY(qreal, sessionGifSpeed, 0.7)
-    CONFIG_PROPERTY(QString, language, QStringLiteral("system"))
+    // Arabic is the shell's default here: the catalogue is 92% complete, and the strings still
+    // missing are long settings descriptions, not anything on the bar, the clock or the dashboard.
+    // A user who wants another language picks it in Nexus; "system" still follows the locale.
+    CONFIG_PROPERTY(QString, language, QStringLiteral("ar"))
     CONFIG_PROPERTY(bool, debugLogs, false)
     CONFIG_PROPERTY(bool, checkUpdates, true)
     CONFIG_PROPERTY(bool, checkSystemUpdates, true)
