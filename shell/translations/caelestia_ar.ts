@@ -14170,7 +14170,19 @@ Click to continue</source>
       <source>This page is not available in this build. Update the shell to get it.</source>
       <translation type="unfinished"/>
     </message>
-  </context>
+      <message>
+      <source>Prayer times</source>
+      <translation>أوقات الصلاة</translation>
+    </message>
+    <message>
+      <source>Times for a place</source>
+      <translation>الأوقات حسب المدينة</translation>
+    </message>
+    <message>
+      <source>Fajr, Dhuhr, Asr, Maghrib and Isha computed for your city</source>
+      <translation>الفجر والظهر والعصر والمغرب والعشاء محسوبة لمدينتك</translation>
+    </message>
+</context>
   <context>
     <name>PageRowIndex</name>
     <message>
@@ -27822,4 +27834,227 @@ The bar disappears while it runs: Plasma&apos;s own desktop and panel come back 
       <translation>ذو الحجة</translation>
     </message>
   </context>
+  <context>
+    <name>PrayerPage</name>
+      <message>
+      <source>Prayer times</source>
+      <translation>أوقات الصلاة</translation>
+    </message>
+    <message>
+      <source>Place</source>
+      <translation>المكان</translation>
+    </message>
+    <message>
+      <source>City</source>
+      <translation>المدينة</translation>
+    </message>
+    <message>
+      <source>Search a city</source>
+      <translation>ابحث عن مدينة</translation>
+    </message>
+    <message>
+      <source>Latitude</source>
+      <translation>خط العرض</translation>
+    </message>
+    <message>
+      <source>Longitude</source>
+      <translation>خط الطول</translation>
+    </message>
+    <message>
+      <source>Method</source>
+      <translation>طريقة الحساب</translation>
+    </message>
+    <message>
+      <source>Calculation method</source>
+      <translation>طريقة الحساب</translation>
+    </message>
+    <message>
+      <source>Which angles the times are computed from</source>
+      <translation>الزوايا التي تُحسب منها الأوقات</translation>
+    </message>
+    <message>
+      <source>Today</source>
+      <translation>اليوم</translation>
+    </message>
+    <message>
+      <source>Set a place to see the times.</source>
+      <translation>حدّد مكاناً لترى الأوقات.</translation>
+    </message>
+    <message>
+      <source>Egyptian General Authority</source>
+      <translation>الهيئة المصرية العامة للمساحة</translation>
+    </message>
+    <message>
+      <source>Muslim World League</source>
+      <translation>رابطة العالم الإسلامي</translation>
+    </message>
+    <message>
+      <source>Umm al-Qura</source>
+      <translation>أم القرى</translation>
+    </message>
+    <message>
+      <source>ISNA</source>
+      <translation>الجمعية الإسلامية لأمريكا الشمالية</translation>
+    </message>
+    <message>
+      <source>University of Islamic Sciences, Karachi</source>
+      <translation>جامعة العلوم الإسلامية، كراتشي</translation>
+    </message>
+    <message>
+      <source>Diyanet, Turkey</source>
+      <translation>ديانت، تركيا</translation>
+    </message>
+    <message>
+      <source>Fajr</source>
+      <translation>الفجر</translation>
+    </message>
+    <message>
+      <source>Sunrise</source>
+      <translation>الشروق</translation>
+    </message>
+    <message>
+      <source>Dhuhr</source>
+      <translation>الظهر</translation>
+    </message>
+    <message>
+      <source>Asr</source>
+      <translation>العصر</translation>
+    </message>
+    <message>
+      <source>Maghrib</source>
+      <translation>المغرب</translation>
+    </message>
+    <message>
+      <source>Isha</source>
+      <translation>العشاء</translation>
+    </message>
+    <message>
+      <source>Cairo</source>
+      <translation>القاهرة</translation>
+    </message>
+    <message>
+      <source>Alexandria</source>
+      <translation>الإسكندرية</translation>
+    </message>
+    <message>
+      <source>Giza</source>
+      <translation>الجيزة</translation>
+    </message>
+    <message>
+      <source>Mecca</source>
+      <translation>مكة المكرمة</translation>
+    </message>
+    <message>
+      <source>Medina</source>
+      <translation>المدينة المنورة</translation>
+    </message>
+    <message>
+      <source>Riyadh</source>
+      <translation>الرياض</translation>
+    </message>
+    <message>
+      <source>Jeddah</source>
+      <translation>جدة</translation>
+    </message>
+    <message>
+      <source>Dubai</source>
+      <translation>دبي</translation>
+    </message>
+    <message>
+      <source>Abu Dhabi</source>
+      <translation>أبوظبي</translation>
+    </message>
+    <message>
+      <source>Doha</source>
+      <translation>الدوحة</translation>
+    </message>
+    <message>
+      <source>Kuwait City</source>
+      <translation>مدينة الكويت</translation>
+    </message>
+    <message>
+      <source>Amman</source>
+      <translation>عمّان</translation>
+    </message>
+    <message>
+      <source>Jerusalem</source>
+      <translation>القدس</translation>
+    </message>
+    <message>
+      <source>Beirut</source>
+      <translation>بيروت</translation>
+    </message>
+    <message>
+      <source>Damascus</source>
+      <translation>دمشق</translation>
+    </message>
+    <message>
+      <source>Baghdad</source>
+      <translation>بغداد</translation>
+    </message>
+    <message>
+      <source>Khartoum</source>
+      <translation>الخرطوم</translation>
+    </message>
+    <message>
+      <source>Tripoli</source>
+      <translation>طرابلس</translation>
+    </message>
+    <message>
+      <source>Tunis</source>
+      <translation>تونس</translation>
+    </message>
+    <message>
+      <source>Algiers</source>
+      <translation>الجزائر</translation>
+    </message>
+    <message>
+      <source>Casablanca</source>
+      <translation>الدار البيضاء</translation>
+    </message>
+    <message>
+      <source>Istanbul</source>
+      <translation>إسطنبول</translation>
+    </message>
+    <message>
+      <source>Karachi</source>
+      <translation>كراتشي</translation>
+    </message>
+    <message>
+      <source>Lahore</source>
+      <translation>لاهور</translation>
+    </message>
+    <message>
+      <source>Dhaka</source>
+      <translation>دكا</translation>
+    </message>
+    <message>
+      <source>Kuala Lumpur</source>
+      <translation>كوالالمبور</translation>
+    </message>
+    <message>
+      <source>Jakarta</source>
+      <translation>جاكرتا</translation>
+    </message>
+    <message>
+      <source>London</source>
+      <translation>لندن</translation>
+    </message>
+    <message>
+      <source>Paris</source>
+      <translation>باريس</translation>
+    </message>
+    <message>
+      <source>Berlin</source>
+      <translation>برلين</translation>
+    </message>
+    <message>
+      <source>New York</source>
+      <translation>نيويورك</translation>
+    </message>
+    <message>
+      <source>Toronto</source>
+      <translation>تورونتو</translation>
+    </message>
+</context>
 </TS>

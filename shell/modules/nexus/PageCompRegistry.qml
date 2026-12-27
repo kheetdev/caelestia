@@ -487,6 +487,16 @@ QtObject {
             }
 
             Page {
+                key: "prayer"
+                label: qsTr("Prayer times")
+                icon: "mosque"
+                status: qsTr("Times for a place")
+                description: qsTr("Fajr, Dhuhr, Asr, Maghrib and Isha computed for your city")
+                keywords: ["prayer", "salah", "fajr", "maghrib", "isha", "islam", "qibla"]
+                component: Component { PrayerPage {} }
+            }
+
+            Page {
                 key: "arpc"
                 label: qsTr("Discord Rich Presence")
                 icon: "sports_esports"
